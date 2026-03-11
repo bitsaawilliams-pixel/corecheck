@@ -1,0 +1,223 @@
+ /* =========================
+   RESET GLOBAL
+========================= */
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: 'Times New Roman', Times, serif;
+  font-style: italic;
+}
+
+/* =========================
+ BODY - BLEU CIEL DYNAMIQUE
+========================= */
+body{
+  min-height:100vh;
+  background: linear-gradient(135deg, #4facfe, #00c6ff, #43e97b);
+  background-size: 300% 300%;
+  animation: backgroundMove 12s ease infinite;
+  color:#ffffff;
+  line-height:1.6;
+  overflow-x:hidden;
+}
+
+/* Animation du fond */
+@keyframes backgroundMove{
+  0%{background-position:0% 50%;}
+  50%{background-position:100% 50%;}
+  100%{background-position:0% 50%;}
+}
+
+/* =========================
+ HEADER
+========================= */
+header{
+  text-align:center;
+  padding:70px 20px;
+  background:rgba(255,255,255,0.15);
+  backdrop-filter: blur(10px);
+  border-bottom:3px solid rgba(255,255,255,0.3);
+  animation: slideDown 1.2s ease;
+}
+
+header h1{
+  font-size:3rem;
+  letter-spacing:3px;
+  text-shadow:0 5px 15px rgba(0,0,0,0.3);
+}
+
+header p{
+  margin-top:15px;
+  font-size:1.2rem;
+  opacity:0.95;
+}
+
+/* =========================
+ NAVIGATION
+========================= */
+nav{
+  text-align:center;
+  padding:20px;
+  background:rgba(0,0,0,0.2);
+}
+
+nav a{
+  text-decoration:none;
+  color:white;
+  font-weight:bold;
+  margin:0 20px;
+  padding:10px 20px;
+  border-radius:30px;
+  transition:0.4s;
+}
+
+nav a:hover{
+  background:white;
+  color:#0072ff;
+  transform:scale(1.1);
+  box-shadow:0 10px 20px rgba(0,0,0,0.3);
+}
+
+/* =========================
+ SECTIONS
+========================= */
+section{
+  width:85%;
+  margin:50px auto;
+  padding:40px;
+  background:rgba(255,255,255,0.2);
+  border-radius:25px;
+  box-shadow:0 20px 40px rgba(0,0,0,0.25);
+  transition:0.5s;
+  animation: fadeUp 1.5s ease;
+}
+
+section:hover{
+  transform:translateY(-10px) scale(1.02);
+}
+
+/* Titres */
+section h2{
+  margin-bottom:20px;
+  font-size:1.8rem;
+  color:#003366;
+  text-transform:uppercase;
+  letter-spacing:2px;
+}
+
+/* =========================
+ LISTES
+========================= */
+ul{
+  padding-left:20px;
+}
+
+li{
+  margin-bottom:10px;
+  transition:0.3s;
+}
+
+li:hover{
+  transform:translateX(10px);
+  color:#003366;
+}
+
+/* =========================
+ TABLEAU TARIFS
+========================= */
+table{
+  width:100%;
+  margin-top:25px;
+  border-collapse:collapse;
+  overflow:hidden;
+  border-radius:20px;
+}
+
+th{
+  background:#003366;
+  color:white;
+  padding:15px;
+  text-transform:uppercase;
+}
+
+td{
+  padding:15px;
+  text-align:center;
+  background:rgba(255,255,255,0.4);
+  color:#003366;
+  font-weight:bold;
+}
+
+tr{
+  transition:0.3s;
+}
+
+tr:hover{
+  background:rgba(255,255,255,0.6);
+  transform:scale(1.02);
+}
+
+/* =========================
+ SPAN
+========================= */
+span{
+  color:#003366;
+  font-weight:bold;
+ 
+}
+
+
+/* =========================
+ FOOTER
+========================= */
+footer{
+  text-align:center;
+  padding:30px;
+  margin-top:60px;
+  background:rgba(0,0,0,0.3);
+  font-size:1rem;
+}
+
+/* =========================
+ ANIMATIONS
+========================= */
+@keyframes slideDown{
+  from{
+      opacity:0;
+      transform:translateY(-60px);
+  }
+  to{
+      opacity:1;
+      transform:translateY(0);
+  }
+}
+
+@keyframes fadeUp{
+  from{
+      opacity:0;
+      transform:translateY(60px);
+  }
+  to{
+      opacity:1;
+      transform:translateY(0);
+  }
+}
+h1{
+  text-decoration: underline;
+  text-align: center;
+}
+h2{
+  text-decoration: underline;
+  text-align: center;
+}
+.YES{
+  font-size: 15px;
+}
+.li {
+  color: #003366;
+}
+.navo  {
+  display: flex;
+  justify-content: center;
+}
